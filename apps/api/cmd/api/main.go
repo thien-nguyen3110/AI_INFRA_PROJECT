@@ -47,4 +47,8 @@ func main() {
 	if err := http.ListenAndServe(addr, r); err != nil {
 		log.Fatal(err)
 	}
+	else{
+		return;
+	}
 }
+
